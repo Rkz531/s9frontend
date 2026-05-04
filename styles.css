@@ -1,0 +1,51 @@
+:root {
+  --primary: #5260a5;
+  --secondary: #dfdfdf;
+  --secondary_dark: #130684;
+  --div_color: #cdcdcd79;
+  --font-base: 16px;
+  --font-lg: 20px;
+  --space: 10px;
+  --border: 3px;
+}
+
+button {
+    background-color:var(--primary);
+    color: var(--secondary);
+    padding: var(--space);
+    border: var(--border);
+    font-size: var(--font-base);
+    cursor: pointer;
+    border-radius: var(--space);
+    box-shadow: 0px 0px 7px 3px rgba(8, 5, 5, 0.3);
+
+}
+button:hover {
+    background-color: var(--secondary_dark)
+}
+div{
+    background-color: var(--div_color) ;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0px 0px 10px 10px rgba(0, 0, 0, 0.215);
+}
+p{
+    color: #dbba35;
+}
+h2{
+    color: #dbba35;
+}
+
+@media screen and (min-width: 480px) {
+    button{
+        font-size: 15px;
+    }
+
+}
+
+@media screen and (min-width: 768px) {
+    button{
+        font-size: 20px;
+    }
+
+}
